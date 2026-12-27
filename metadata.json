@@ -1,0 +1,6 @@
+{
+  "name": "UrbanMart Store",
+  "description": "Shop Smart, Live Better. Full-stack American-style modern e-commerce storefront and admin dashboard powered by Express, React, and MySQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
